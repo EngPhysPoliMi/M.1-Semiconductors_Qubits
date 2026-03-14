@@ -1,6 +1,6 @@
-# x.y - Template
+# M.1 - Semiconductors Qubits
 
-Repository for "Template".
+Repository for "Semiconductors Qubits".
 
 
 ## Use instructions
